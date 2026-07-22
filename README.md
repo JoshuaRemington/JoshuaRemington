@@ -20,7 +20,7 @@ Welcome to my GitHub! I'm a passionate Cybersecurity Engineer, and this is where
 
 ### 2. **USD Capstone**
    - **Description**: Developed comprehensive system security requirements report, conducted pre-hardening vulnerability and risk assessments, and created a detailed security hardening plan that improved control effectiveness and compliance posture. Produced updated security hardening report with prioritized recommendations, demonstrating risk mitigation and remediation strategies for enterprise systems. Authored AI-specific security requirements report, secure architecture guide, AI threat model, control catalog, and risk ownership documentation to support governance and responsible AI risk 
-   - **Link to Project**: https://drive.google.com/drive/folders/1mBXoG9AONKpMqAB3KWCdSMt_ZEHhK2i5?usp=drive_link
+   - **Link to Project**: https://github.com/JoshuaRemington/USD_Capstone
 
 ### 3. **TryHackMe**
    - **Description**: A comprehensive collection of detailed writeups and solutions for TryHackMe cybersecurity rooms, covering offensive security, ethical hacking, vulnerability exploitation, privilege escalation, web application security, network enumeration, Active Directory attacks, and blue-team defensive techniques. This repository showcases hands-on practical skills in penetration testing, threat hunting, and real-world attack/defense scenarios across varying difficulty levels.
