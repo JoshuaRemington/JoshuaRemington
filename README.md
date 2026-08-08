@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Joshua Remington
 
-Welcome to my GitHub! I'm a passionate Cybersecurity Engineer, and this is where I share my work and projects. Below you'll find some of my best work, along with a bit about me.
+Welcome to my GitHub! I'm a passionate Cybersecurity Engineering student, and this is where I share my work and projects. Below you'll find some of my best work, along with a bit about me.
 
 ---
 
 ## 🚀 About Me
 
-- **🔭 Currently working on**: Malware Analysis Labs and TryHackMe Writeups
+- **🔭 Currently working on**: USD Capstone
 - **🌱 Learning**: CYBR-516: Cyber Engineering Research II
 - **💬 How to reach me**: joshua.remington12@gmail.com / www.linkedin.com/in/josh-remington-798b08285
 
