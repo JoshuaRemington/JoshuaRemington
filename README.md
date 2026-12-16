@@ -1,13 +1,14 @@
 # 👋 Hi, I'm Joshua Remington
 
-Welcome to my GitHub! I'm a passionate Cybersecurity Engineering student, and this is where I share my work and projects. Below you'll find some of my best work, along with a bit about me.
+Welcome to my GitHub! I'm a SOC Audit Associate focused on SOC2 compliance with a passion for cybersecurity and security practices. I graduated from USD with a Master's in Cybersecurity Engineering. I love reading, going to the gym, and playing video games.
 
 ---
 
 ## 🚀 About Me
 
-- **🔭 Currently working on**: USD Capstone
-- **🌱 Learning**: CYBR-516: Cyber Engineering Research II
+- **💼 Job Title**: SOC Audit Associate
+- **🎓 Education**: M.S. Cybersecurity Engineering, University of San Diego and B.S. Computer Science, California State University San Marcos
+- **📜 Certification**: CompTIA Network+ , CompTIA Security+ , CompTIA CYSA+
 - **💬 How to reach me**: joshua.remington12@gmail.com / www.linkedin.com/in/josh-remington-798b08285
 
 ---
@@ -53,13 +54,6 @@ Welcome to my GitHub! I'm a passionate Cybersecurity Engineering student, and th
 > Feel free to check out more of my projects in the repositories section of my profile!
 
 ---
-
-## 🛠️ Skills
-
-- **Languages**: Python, JavaScript, Java, C++, C#, HTML, CSS
-- **Frameworks/Libraries**: React
-- **Databases**: MySQL
-
 ---
 
 ## 🔗 Connect with Me
