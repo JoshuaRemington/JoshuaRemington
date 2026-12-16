@@ -24,7 +24,7 @@ Welcome to my GitHub! I'm a SOC Audit Associate focused on SOC2 compliance with 
    - **Link to Project**: https://github.com/JoshuaRemington/USD_Capstone
 
 ### 3. **GRC Risk & Compliance Assessment**
-   - **Description**: •	Built a Risk Register and NIST CSF / ISO 27001 Gap Analysis for the Active Directory Home lab, identifying and prioritizing 13 risks related to access control, monitoring, privilege escalation, and recovery. Mapped existing technical controls to industry frameworks and developed recommendations to improve governance and compliance readiness.
+   - **Description**: Built a Risk Register and NIST CSF / ISO 27001 Gap Analysis for the Active Directory Home lab, identifying and prioritizing 13 risks related to access control, monitoring, privilege escalation, and recovery. Mapped existing technical controls to industry frameworks and developed recommendations to improve governance and compliance readiness.
    - **Link to Project**: https://github.com/JoshuaRemington/GRC_Risk-Compliance_Assessment
 
 ### 4. **TryHackMe**
